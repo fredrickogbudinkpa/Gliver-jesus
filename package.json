@@ -1,0 +1,13 @@
+
+{
+  "name": "gliver-flutterwave-webhook",
+  "version": "1.0.0",
+  "main": "flutterwave-webhook.js",
+  "scripts": { "start": "node flutterwave-webhook.js" },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0"
+  }
+}
